@@ -1,0 +1,24 @@
+# Внутриигровые консольные команды
+
+- `dsc_copy_world_seed`
+- `dsc_test`
+- `dsc_dump_block`
+- `dsc_dump_entity`
+- `dsc_dump_item`
+- `dsc_gm`
+- `dsc_gd`
+- `dsc_moon_phase`
+- `dsc_give_bow`
+- `dsc_give_sword`
+- `dsc_lf`
+- `dsc_remove_dropped_items`
+- `dsc_scan_entities`
+- `dsc_time_set`
+- `dsc_sv`
+- `dsc_clean_up_memory`
+- `dsc_instances`
+- `dsc_set_hunger`
+- `new_dsc_seed`
+- `bloodmoon`
+- `dsc_mob_killer`
+- `dsc_reload_scripts`
