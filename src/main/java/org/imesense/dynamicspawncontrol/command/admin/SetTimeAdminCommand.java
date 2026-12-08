@@ -49,7 +49,7 @@ public final class SetTimeAdminCommand extends CommandBase
     }
 
     @Override
-    public void execute(@Nonnull MinecraftServer server, @Nonnull ICommandSender sender, @Nonnull String[] args) throws CommandException
+    public void execute(@Nonnull MinecraftServer server, @Nonnull ICommandSender sender, @Nonnull String... args) throws CommandException
     {
         if (args.length < 1 || args.length > 2)
             throw new CommandException(getUsage(sender));

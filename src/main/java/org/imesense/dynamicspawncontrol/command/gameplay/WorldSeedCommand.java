@@ -30,7 +30,7 @@ public class WorldSeedCommand extends AnnotatedCommand
     }
 
     @Override
-    public void execute(@Nonnull MinecraftServer server, @Nonnull ICommandSender sender, @Nonnull String[] args) throws CommandException
+    public void execute(@Nonnull MinecraftServer server, @Nonnull ICommandSender sender, @Nonnull String... args) throws CommandException
     {
         EntityPlayer player = requirePlayer(sender);
         long seed = server.getWorld(0).getSeed();
